@@ -164,7 +164,7 @@ chatgpt 免费资源整理和操作文档
 
 ### 9.sd 文生图片
 
-    [https://stablediffusionweb.com/](https://stablediffusionweb.com/)
+    [https://yeri.ai/](https://yeri.ai/)
 
 ### 10.runay
 
